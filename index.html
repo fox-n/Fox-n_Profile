@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nadiia Smilianska — Junior ML / AI Engineer · LLM &amp; RAG Applications</title>
+<meta name="description" content="Junior ML / AI Engineer specialising in LLM &amp; RAG applications and predictive modeling. Ten years of QA and validation engineering, three deployed end-to-end ML projects, 9 peer-reviewed papers on signal detection and applied statistics.">
+<meta name="author" content="Nadiia Smilianska">
+<meta name="keywords" content="Machine Learning Engineer, AI Engineer, LLM, RAG, LangChain, LangGraph, Python, PyTorch, XGBoost, NLP, Sentence Transformers, time series forecasting, MLOps, SHAP, model evaluation, Kyiv, Ukraine">
+<link rel="canonical" href="https://fox-n.github.io/Fox-n_Profile/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Nadiia Smilianska — Junior ML / AI Engineer">
+<meta property="og:description" content="LLM &amp; RAG applications, predictive modeling, and evaluation rigor built on ten years of validating high-stakes hardware–software systems.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/127344863?v=4">
+<meta property="og:url" content="https://fox-n.github.io/Fox-n_Profile/">
+<meta property="profile:first_name" content="Nadiia">
+<meta property="profile:last_name" content="Smilianska">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Nadiia Smilianska — Junior ML / AI Engineer">
+<meta name="twitter:description" content="LLM &amp; RAG applications, predictive modeling, and evaluation rigor built on ten years of validating high-stakes systems.">
+<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/127344863?v=4">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace' fill='%238b7cf6'>N</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nadiia Smilianska",
+  "jobTitle": "Junior Machine Learning / AI Engineer",
+  "email": "mailto:nadiiasmilianska@gmail.com",
+  "image": "https://avatars.githubusercontent.com/u/127344863?v=4",
+  "address": {"@type": "PostalAddress", "addressLocality": "Kyiv", "addressCountry": "UA"},
+  "alumniOf": ["National Aviation University", "Data Loves Academy"],
+  "knowsAbout": ["Machine Learning", "Natural Language Processing", "Large Language Models", "Retrieval-Augmented Generation", "Time Series Forecasting", "Model Evaluation"],
+  "sameAs": [
+    "https://github.com/fox-n",
+    "https://www.linkedin.com/in/nadiia-smilianska-86034413b/",
+    "https://scholar.google.com/citations?user=cmXzl2QAAAAJ"
+  ]
+}
+</script>
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --bg:#0a0a0a;
+  --bg-elev:#121212;
+  --bg-elev-2:#171717;
+  --line:#242424;
+  --line-strong:#333;
+  --text:#ededed;
+  --text-2:#a3a3a3;
+  --text-3:#6f6f6f;
+  --accent:#a78bfa;
+  --accent-soft:rgba(167,139,250,.12);
+  --accent-line:rgba(167,139,250,.32);
+  --shadow:0 1px 0 rgba(255,255,255,.03) inset;
+  --nav-bg:rgba(10,10,10,.72);
+}
+[data-theme="light"]{
+  --bg:#fafafa;
+  --bg-elev:#fff;
+  --bg-elev-2:#f4f4f5;
+  --line:#e6e6e6;
+  --line-strong:#d4d4d4;
+  --text:#141414;
+  --text-2:#5c5c5c;
+  --text-3:#8a8a8a;
+  --accent:#6d43d8;
+  --accent-soft:rgba(109,67,216,.09);
+  --accent-line:rgba(109,67,216,.3);
+  --shadow:none;
+  --nav-bg:rgba(250,250,250,.75);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  transition:background-color .3s ease,color .3s ease;
+}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:var(--bg)}
+
+/* ---------- layout ---------- */
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:40px}
+.sec-num{
+  font-family:"JetBrains Mono",monospace;font-size:.78rem;
+  color:var(--accent);letter-spacing:.04em;padding-top:6px;
+}
+h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.65rem,4vw,2.1rem);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+h3{font-family:"Space Grotesk",sans-serif;font-weight:600;letter-spacing:-.01em}
+p{max-width:65ch;color:var(--text-2)}
+.prose p + p{margin-top:1.1em}
+strong{color:var(--text);font-weight:600}
+
+/* ---------- nav ---------- */
+nav{
+  position:sticky;top:0;z-index:50;
+  background:var(--nav-bg);
+  backdrop-filter:saturate(180%) blur(14px);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease;
+}
+nav.scrolled{border-bottom-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1rem;letter-spacing:-.02em}
+.brand span{color:var(--accent)}
+.nav-links{display:none;gap:28px;align-items:center}
+.nav-links a{
+  font-size:.86rem;color:var(--text-2);position:relative;padding:4px 0;
+  transition:color .2s ease;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+  background:var(--accent);transition:width .25s ease;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{width:100%}
+.theme-btn{
+  display:grid;place-items:center;width:36px;height:36px;flex:none;
+  border:1px solid var(--line);border-radius:9px;background:transparent;
+  color:var(--text-2);cursor:pointer;transition:all .2s ease;
+}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent-line);background:var(--accent-soft)}
+.theme-btn svg{width:17px;height:17px}
+[data-theme="dark"] .icon-sun{display:block}
+[data-theme="dark"] .icon-moon{display:none}
+[data-theme="light"] .icon-sun{display:none}
+[data-theme="light"] .icon-moon{display:block}
+
+/* ---------- hero ---------- */
+.hero{padding:80px 0 72px;border-top:0}
+.hero-grid{display:flex;flex-direction:column-reverse;gap:36px;align-items:flex-start}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:"JetBrains Mono",monospace;font-size:.75rem;letter-spacing:.02em;
+  color:var(--accent);border:1px solid var(--accent-line);background:var(--accent-soft);
+  padding:5px 12px;border-radius:999px;margin-bottom:22px;
+}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+h1{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:clamp(2.6rem,8.5vw,4.5rem);
+  font-weight:700;line-height:1.02;letter-spacing:-.035em;
+  margin-bottom:14px;
+}
+.role{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:clamp(1.05rem,3vw,1.45rem);font-weight:500;
+  color:var(--text-2);letter-spacing:-.01em;line-height:1.4;margin-bottom:26px;
+}
+.role em{font-style:normal;color:var(--accent)}
+.hero p{font-size:1.02rem;margin-bottom:32px}
+.avatar-box{position:relative;flex:none}
+.avatar{
+  width:132px;height:132px;border-radius:16px;object-fit:cover;
+  border:1px solid var(--line-strong);display:block;
+  filter:grayscale(.15);
+}
+.avatar-box::after{
+  content:"";position:absolute;inset:-9px;border-radius:22px;
+  border:1px solid var(--line);pointer-events:none;
+}
+
+/* ---------- buttons ---------- */
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.9rem;font-weight:500;padding:11px 18px;border-radius:9px;
+  border:1px solid var(--line-strong);color:var(--text);background:transparent;
+  transition:transform .18s ease,border-color .2s ease,background .2s ease,color .2s ease;
+}
+.btn svg{width:16px;height:16px;flex:none}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent-line);color:var(--accent);background:var(--accent-soft)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:#0a0a0a;font-weight:600}
+.btn-primary:hover{background:var(--accent);color:#0a0a0a;opacity:.88;border-color:var(--accent)}
+
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
+  margin-top:48px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.stat{background:var(--bg);padding:20px 18px}
+.stat b{
+  display:block;font-family:"Space Grotesk",sans-serif;
+  font-size:1.6rem;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin-bottom:4px;
+}
+.stat span{font-size:.78rem;color:var(--text-3);line-height:1.45;display:block}
+
+/* ---------- skills ---------- */
+.skill-grid{display:grid;gap:12px}
+.skill-card{
+  border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg-elev);
+  box-shadow:var(--shadow);transition:border-color .25s ease;
+}
+.skill-card:hover{border-color:var(--line-strong)}
+.skill-card h3{
+  font-size:.76rem;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--accent);margin-bottom:14px;font-family:"JetBrains Mono",monospace;font-weight:500;
+}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:.78rem;color:var(--text-2);border:1px solid var(--line);
+  background:var(--bg-elev-2);padding:4px 9px;border-radius:6px;line-height:1.5;
+  transition:color .2s ease,border-color .2s ease;
+}
+.skill-card:hover .tag{border-color:var(--line-strong)}
+.note{font-size:.8rem;color:var(--text-3);margin-top:14px;font-style:italic}
+
+/* ---------- projects ---------- */
+.proj{
+  border:1px solid var(--line);border-radius:14px;background:var(--bg-elev);
+  padding:26px;margin-bottom:16px;box-shadow:var(--shadow);
+  transition:border-color .3s ease,transform .3s ease;
+}
+.proj:hover{border-color:var(--accent-line);transform:translateY(-3px)}
+.proj-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:6px}
+.proj h3{font-size:1.22rem;line-height:1.3;max-width:34ch}
+.proj-links{display:flex;gap:8px;flex:none}
+.ilink{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:8px;
+  border:1px solid var(--line);color:var(--text-2);transition:all .2s ease;
+}
+.ilink:hover{color:var(--accent);border-color:var(--accent-line);background:var(--accent-soft)}
+.ilink svg{width:16px;height:16px}
+.proj-kicker{
+  font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--text-3);
+  letter-spacing:.02em;margin-bottom:18px;
+}
+.pss{display:grid;gap:14px;margin-bottom:18px}
+.pss-row{display:grid;gap:4px}
+.pss-label{
+  font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--text-3);
+}
+.pss-row p{font-size:.93rem;margin:0}
+.impact{
+  border-left:2px solid var(--accent);background:var(--accent-soft);
+  padding:12px 16px;border-radius:0 8px 8px 0;
+}
+.impact .pss-label{color:var(--accent)}
+.impact p{color:var(--text)}
+.metrics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.metric{
+  font-family:"JetBrains Mono",monospace;font-size:.76rem;
+  border:1px solid var(--accent-line);color:var(--accent);
+  padding:4px 10px;border-radius:6px;background:var(--accent-soft);
+}
+.proj .tags{padding-top:14px;border-top:1px solid var(--line)}
+
+/* ---------- timeline ---------- */
+.tl{position:relative;padding-left:26px}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:36px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-25px;top:8px;width:11px;height:11px;border-radius:50%;
+  background:var(--bg);border:1px solid var(--line-strong);transition:all .25s ease;
+}
+.tl-item:hover::before{border-color:var(--accent);background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.tl-date{font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--text-3);letter-spacing:.02em}
+.tl-item h3{font-size:1.05rem;margin:5px 0 2px}
+.tl-org{font-size:.88rem;color:var(--accent);margin-bottom:10px}
+.tl-item ul{list-style:none;display:grid;gap:7px}
+.tl-item li{
+  position:relative;padding-left:16px;font-size:.92rem;color:var(--text-2);
+  max-width:65ch;line-height:1.65;
+}
+.tl-item li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:1px;background:var(--text-3)}
+.tl-muted h3{color:var(--text-3);font-weight:500;font-size:.95rem}
+
+/* ---------- education / research ---------- */
+.two-col{display:grid;gap:14px}
+.card{
+  border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg-elev);
+  box-shadow:var(--shadow);transition:border-color .25s ease;
+}
+.card:hover{border-color:var(--line-strong)}
+.card .tl-date{display:block;margin-bottom:8px}
+.card h3{font-size:1.05rem;margin-bottom:4px}
+.card .tl-org{margin-bottom:10px}
+.card p{font-size:.92rem;margin:0}
+.lang-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+
+/* ---------- contact ---------- */
+.contact-inner{max-width:640px}
+.contact-inner h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:18px}
+.contact-inner > p{font-size:1.02rem;margin-bottom:30px}
+.links-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+footer{
+  border-top:1px solid var(--line);padding:28px 0;
+  font-size:.8rem;color:var(--text-3);
+  display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;
+}
+footer .mono{font-family:"JetBrains Mono",monospace}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.2,.6,.2,1),transform .6s cubic-bezier(.2,.6,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  *{animation:none!important;transition-duration:.01ms!important}
+}
+
+/* ---------- breakpoints ---------- */
+@media (min-width:768px){
+  section{padding:96px 0}
+  .wrap{padding:0 40px}
+  .nav-links{display:flex}
+  .hero{padding:110px 0 96px}
+  .hero-grid{flex-direction:row;justify-content:space-between;align-items:flex-start;gap:56px}
+  .avatar{width:158px;height:158px}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .skill-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:repeat(2,1fr)}
+  .proj{padding:32px}
+  .pss{grid-template-columns:1fr 1fr;gap:22px}
+  .impact{grid-column:1/-1}
+}
+@media (min-width:1024px){
+  section{padding:112px 0}
+  .hero{padding:132px 0 112px}
+  .avatar{width:180px;height:180px}
+  .sec-head{margin-bottom:52px}
+  .skill-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand">NS<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle colour theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>Open to ML / AI Engineer roles · Kyiv, Ukraine · Remote</div>
+        <h1>Nadiia<br>Smilianska</h1>
+        <p class="role">Junior ML / AI Engineer <em>·</em> LLM &amp; RAG Applications <em>·</em> Predictive Modeling</p>
+        <p>
+          I build machine learning and LLM applications end to end — three of them deployed or published,
+          each one scored on data the model had never seen. Before that, ten years of QA and validation
+          on complex hardware–software systems, plus <strong>9 peer-reviewed papers</strong> on signal
+          detection and applied statistics.
+          That background means I don't just report a metric: I show where a model breaks, and how much
+          of the error belongs to the data rather than the model.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Contact
+          </a>
+          <a class="btn" href="./cv.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download CV
+          </a>
+          <a class="btn" href="https://github.com/fox-n" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="avatar-box">
+        <img class="avatar" src="https://avatars.githubusercontent.com/u/127344863?v=4" alt="Portrait of Nadiia Smilianska" width="180" height="180" loading="eager">
+      </div>
+    </div>
+
+    <div class="stats rv">
+      <div class="stat"><b>3</b><span>End-to-end ML projects, deployed or published</span></div>
+      <div class="stat"><b>10 yrs</b><span>Engineering: QA, validation, embedded hardware</span></div>
+      <div class="stat"><b>9</b><span>Peer-reviewed papers, h-index 3 (IEEE)</span></div>
+      <div class="stat"><b>0.94</b><span>Best ROC-AUC, on 80,858 held-out pairs</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">01</span><h2>About</h2></div>
+    <div class="prose rv">
+      <p>
+        I'm a machine learning engineer at the start of an ML career but not at the start of an
+        engineering one. For ten years I designed test strategy and ran independent verification and
+        validation on systems where a wrong answer is expensive — embedded IoT devices at Ajax Systems,
+        then defence electronics qualified to MIL-STD-810G and 461G. My job was to find the conditions
+        under which something that looks fine stops working. That is, almost exactly, the job of
+        evaluating a model.
+      </p>
+      <p>
+        In December 2025 I moved that skill set into ML through an intensive programme at Data Loves
+        Academy, covering classical ML, NLP, deep learning in PyTorch, time series, MLOps and LLM
+        applications. I built three end-to-end projects there: a <strong>semantic duplicate-question
+        detector</strong> over 323,000 question pairs, a <strong>customer targeting model</strong> with
+        SHAP explainability and a decile lift table for the marketing side, and a
+        <strong>retail demand forecaster</strong> validated across 12 rolling backtest windows. Each was
+        benchmarked against real baselines, scored once on held-out data, and deployed or published.
+      </p>
+      <p>
+        On the LLM side I work with LangChain (LCEL), prompt engineering, few-shot classification with
+        Claude and Llama 3.1, and ReAct agents with tool use and memory. Coursework covered RAG and RAG
+        evaluation, LangGraph multi-agent workflows, LangSmith tracing, vector databases, and Docker —
+        the pieces I'm now extending into production-shaped projects.
+      </p>
+      <p>
+        The research background is the other half of it. My master's was in radar communications and
+        signal processing, with a second specialisation in data processing; at Ukrspetstechnika I built
+        mathematical models of radio-wave propagation and statistical signal-detection algorithms, work
+        that produced 9 peer-reviewed publications (h-index 3, IEEE, published under my maiden name
+        N. Babanska). Detection theory, false-positive rates, and knowing when a result is real rather
+        than an artefact of the sample — that is where I started, and it's still how I read a model.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">02</span><h2>Skills</h2></div>
+    <div class="skill-grid">
+      <div class="skill-card rv">
+        <h3>Languages &amp; Data</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">NumPy</span>
+          <span class="tag">scikit-learn</span><span class="tag">SQL</span><span class="tag">Git / GitHub</span>
+          <span class="tag">Pull requests &amp; code review</span><span class="tag">Jupyter</span><span class="tag">Google Colab</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>Machine Learning</h3>
+        <div class="tags">
+          <span class="tag">scikit-learn Pipelines</span><span class="tag">XGBoost</span><span class="tag">LightGBM</span>
+          <span class="tag">Ridge / Lasso</span><span class="tag">KNN</span><span class="tag">Decision Trees</span>
+          <span class="tag">Random Forest</span><span class="tag">Ensembles</span><span class="tag">Multi-class classification</span>
+          <span class="tag">SMOTE / ADASYN</span><span class="tag">Feature engineering</span><span class="tag">Cross-validation</span>
+          <span class="tag">RandomizedSearchCV</span><span class="tag">Hyperopt</span><span class="tag">Optuna</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>NLP &amp; LLM</h3>
+        <div class="tags">
+          <span class="tag">Sentence Transformers</span><span class="tag">BERT embeddings</span><span class="tag">Semantic similarity</span>
+          <span class="tag">TF-IDF</span><span class="tag">n-grams</span><span class="tag">Tokenisation</span>
+          <span class="tag">Lemmatisation</span><span class="tag">NLTK</span><span class="tag">LangChain (LCEL)</span>
+          <span class="tag">Prompt engineering</span><span class="tag">ReAct agents</span><span class="tag">Tool use &amp; memory</span>
+          <span class="tag">Few-shot LLM classification</span><span class="tag">Claude</span><span class="tag">Llama 3.1</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>Deep Learning &amp; Time Series</h3>
+        <div class="tags">
+          <span class="tag">PyTorch</span><span class="tag">Feed-forward networks</span><span class="tag">Backpropagation</span>
+          <span class="tag">RNN / LSTM</span><span class="tag">ARIMA / SARIMAX</span><span class="tag">AutoARIMA</span>
+          <span class="tag">Prophet</span><span class="tag">Theta</span><span class="tag">Exponential Smoothing</span>
+          <span class="tag">Darts</span><span class="tag">Stationarity</span><span class="tag">ACF / PACF</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>Model Evaluation</h3>
+        <div class="tags">
+          <span class="tag">Held-out testing</span><span class="tag">Backtesting</span><span class="tag">Error analysis</span>
+          <span class="tag">ROC-AUC</span><span class="tag">F1</span><span class="tag">Precision / recall</span>
+          <span class="tag">Log loss</span><span class="tag">RMSE / MAE / R²</span><span class="tag">SHAP explainability</span>
+          <span class="tag">Decile lift</span><span class="tag">Cumulative gains</span><span class="tag">Leakage detection</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>Deployment &amp; MLOps</h3>
+        <div class="tags">
+          <span class="tag">Streamlit Cloud</span><span class="tag">REST APIs</span><span class="tag">Model serialisation</span>
+          <span class="tag">Reproducible pipelines</span><span class="tag">Notebook → .py modules</span>
+          <span class="tag">Full ML lifecycle</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>Foundations</h3>
+        <div class="tags">
+          <span class="tag">RAG &amp; RAG evaluation</span><span class="tag">LangGraph multi-agent</span><span class="tag">LangSmith tracing</span>
+          <span class="tag">Vector databases</span><span class="tag">Vector search</span><span class="tag">Docker</span>
+          <span class="tag">CI/CD</span><span class="tag">Clustering</span><span class="tag">PCA / t-SNE</span>
+          <span class="tag">Transformer architecture</span><span class="tag">Algorithms &amp; data structures</span>
+        </div>
+        <p class="note">Covered in coursework; being extended into project work.</p>
+      </div>
+      <div class="skill-card rv">
+        <h3>Engineering &amp; QA</h3>
+        <div class="tags">
+          <span class="tag">Test design &amp; strategy</span><span class="tag">Requirements analysis</span>
+          <span class="tag">RTM / TTM</span><span class="tag">Independent V&amp;V</span>
+          <span class="tag">MIL-STD-810G / 461G</span><span class="tag">Project documentation</span>
+        </div>
+      </div>
+      <div class="skill-card rv">
+        <h3>Working With People</h3>
+        <div class="tags">
+          <span class="tag">Presenting to non-technical stakeholders</span><span class="tag">Problem decomposition</span>
+          <span class="tag">Data-driven decision making</span><span class="tag">Team leadership</span>
+          <span class="tag">Mentoring</span><span class="tag">Cross-functional translation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">03</span><h2>Featured Projects</h2></div>
+
+    <!-- 1 -->
+    <article class="proj rv">
+      <div class="proj-top">
+        <h3>Semantic Duplicate-Question Detection</h3>
+        <div class="proj-links">
+          <a class="ilink" href="https://quora-semantic-duplicate-detection.streamlit.app/" target="_blank" rel="noopener" aria-label="Live Streamlit demo" title="Live demo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+          </a>
+          <a class="ilink" href="https://github.com/fox-n/Quora-semantic-duplicate-detection" target="_blank" rel="noopener" aria-label="Source code on GitHub" title="Source code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="proj-kicker">NLP · Sentence Transformers · Semantic search · Live deployment</p>
+      <div class="pss">
+        <div class="pss-row">
+          <span class="pss-label">Problem</span>
+          <p>Q&amp;A platforms accumulate the same question written five different ways. Keyword search misses them, because duplicates often share almost no vocabulary — the overlap is in meaning, not in words.</p>
+        </div>
+        <div class="pss-row">
+          <span class="pss-label">Solution</span>
+          <p>Benchmarked 5 approaches across 323,000 question pairs — lexical overlap, TF-IDF, gradient boosting on engineered features, few-shot LLM classification, and a fine-tuned Sentence Transformers bi-encoder. The bi-encoder compares an incoming query against a precomputed embedding index, so retrieval stays fast at scale. Scored once on 80,858 held-out pairs; test results matched validation to three decimal places.</p>
+        </div>
+        <div class="pss-row impact">
+          <span class="pss-label">Impact</span>
+          <p>F1 0.82 and ROC-AUC 0.94 — <strong>31% better duplicate detection than keyword search</strong>. Error analysis went one step further and showed roughly <strong>22% of the remaining errors were mislabelled source data</strong>, not model failures, which reframes what "ceiling performance" means on this dataset. Deployed as a live Streamlit app.</p>
+        </div>
+      </div>
+      <div class="metrics">
+        <span class="metric">F1 0.82</span><span class="metric">ROC-AUC 0.94</span>
+        <span class="metric">log loss 0.35</span><span class="metric">323k pairs</span><span class="metric">80,858 held out</span>
+      </div>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">Sentence Transformers</span><span class="tag">BERT embeddings</span>
+        <span class="tag">XGBoost</span><span class="tag">TF-IDF</span><span class="tag">Few-shot LLM</span>
+        <span class="tag">Streamlit Cloud</span>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="proj rv">
+      <div class="proj-top">
+        <h3>Customer Targeting Model for Marketing Campaigns</h3>
+        <div class="proj-links">
+          <a class="ilink" href="https://github.com/fox-n/ML-Project-with-Bank-Marketing-Dataset" target="_blank" rel="noopener" aria-label="Source code on GitHub" title="Source code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="proj-kicker">Tabular ML · XGBoost · SHAP · Bayesian optimisation</p>
+      <div class="pss">
+        <div class="pss-row">
+          <span class="pss-label">Problem</span>
+          <p>A bank's outbound campaign calls the entire customer base to sell term deposits. Most calls fail. The question is not "who might convert" in the abstract — it's which 20% of customers to call so the team spends its time where conversions actually are.</p>
+        </div>
+        <div class="pss-row">
+          <span class="pss-label">Solution</span>
+          <p>Four model families inside leak-safe scikit-learn Pipelines, with two-stage tuning: RandomizedSearchCV for a coarse sweep, then Bayesian optimisation with Hyperopt. During evaluation I found a leaky feature that inflated the headline score and removed it — shipping the weaker but genuinely deployable model. Delivered with SHAP explainability plus a decile lift table and cumulative gains chart so the marketing team could act on it directly.</p>
+        </div>
+        <div class="pss-row impact">
+          <span class="pss-label">Impact</span>
+          <p>ROC-AUC 0.816 on held-out data. The targeting model captures <strong>66.7% of all conversions from the top 20% of the customer base</strong> — the same result for <strong>3.3× fewer sales calls</strong>.</p>
+        </div>
+      </div>
+      <div class="metrics">
+        <span class="metric">ROC-AUC 0.816</span><span class="metric">3.3× fewer calls</span>
+        <span class="metric">66.7% of conversions @ top 20%</span><span class="metric">leak removed</span>
+      </div>
+      <div class="tags">
+        <span class="tag">XGBoost</span><span class="tag">scikit-learn Pipelines</span><span class="tag">Hyperopt</span>
+        <span class="tag">SHAP</span><span class="tag">RandomizedSearchCV</span><span class="tag">Class imbalance</span>
+        <span class="tag">Decile lift / gains</span>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="proj rv">
+      <div class="proj-top">
+        <h3>Retail Demand Forecasting with Backtested Accuracy</h3>
+        <div class="proj-links">
+          <a class="ilink" href="https://github.com/fox-n/Retail-demand-forecasting" target="_blank" rel="noopener" aria-label="Source code on GitHub" title="Source code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="proj-kicker">Time series · XGBoost · Darts · Prophet · Rolling backtest</p>
+      <div class="pss">
+        <div class="pss-row">
+          <span class="pss-label">Problem</span>
+          <p>Retail demand planning still runs on naive carry-forward heuristics. A forecast that beats the baseline on one lucky split is worthless — the business needs a number that holds up month after month.</p>
+        </div>
+        <div class="pss-row">
+          <span class="pss-label">Solution</span>
+          <p>Benchmarked 8 approaches on identical splits: naive baseline, ARIMA, SARIMAX, AutoARIMA, Exponential Smoothing, XGBoost, Prophet, RNN-LSTM and a Transformer. Rather than trusting a single hold-out, I validated the winner with a rolling backtest across 12 consecutive monthly windows and checked residuals for systematic bias.</p>
+        </div>
+        <div class="pss-row impact">
+          <span class="pss-label">Impact</span>
+          <p>MAPE 22.1% against a 34.1% naive baseline — <strong>35% lower forecasting error than the method the business uses today</strong>, with a backtest average of 18.0% that stayed stable across all 12 monthly windows.</p>
+        </div>
+      </div>
+      <div class="metrics">
+        <span class="metric">MAPE 22.1%</span><span class="metric">vs 34.1% naive</span>
+        <span class="metric">−35% error</span><span class="metric">18.0% backtest avg</span><span class="metric">8 models compared</span>
+      </div>
+      <div class="tags">
+        <span class="tag">XGBoost</span><span class="tag">Darts</span><span class="tag">Prophet</span>
+        <span class="tag">ARIMA / SARIMAX</span><span class="tag">RNN-LSTM</span><span class="tag">Transformer</span>
+        <span class="tag">Rolling backtest</span><span class="tag">Residual analysis</span>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="proj rv">
+      <div class="proj-top">
+        <h3>ML Coursework Notebook Collection</h3>
+        <div class="proj-links">
+          <a class="ilink" href="https://github.com/fox-n/ML_course_homeworks" target="_blank" rel="noopener" aria-label="Source code on GitHub" title="Source code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="proj-kicker">20+ hands-on notebooks · Open working record</p>
+      <div class="pss">
+        <div class="pss-row impact" style="grid-column:1/-1">
+          <span class="pss-label">Why it's here</span>
+          <p>Twenty-plus worked notebooks covering statistics, regression, boosting, time series, NLP, PyTorch and LangChain — the full trail behind the projects above. Useful if you want to see how I actually work through a problem rather than only the polished result.</p>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">Statistics</span><span class="tag">Regression</span><span class="tag">Boosting</span>
+        <span class="tag">Time series</span><span class="tag">NLP</span><span class="tag">PyTorch</span><span class="tag">LangChain</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">04</span><h2>Experience</h2></div>
+    <div class="tl">
+
+      <div class="tl-item rv">
+        <span class="tl-date">Jun 2026 — Aug 2026</span>
+        <h3>Machine Learning Intern</h3>
+        <p class="tl-org">Data Loves Academy</p>
+        <ul>
+          <li>Built ML and LLM applications end to end — data preparation, feature engineering, model selection, evaluation and deployment — across NLP, tabular and time-series problems.</li>
+          <li>Shipped three projects to public repositories, one with a live Streamlit deployment, each benchmarked against a real baseline and scored on unseen data.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item rv">
+        <span class="tl-date">Oct 2024 — May 2026</span>
+        <h3>QA Team Lead</h3>
+        <p class="tl-org">NDA · Defence electronics</p>
+        <ul>
+          <li>Owned test strategy across several concurrent hardware/software projects, from requirements through to field acceptance; authored test plans and traceability matrices to MIL-STD-810G and 461G.</li>
+          <li>Turned raw field-trial data into go/no-go decisions for engineering leadership — the same analysis-to-recommendation loop as model evaluation, with higher stakes.</li>
+          <li>Hired and developed the team: KPI framework, individual development plans, mentoring.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item tl-muted rv">
+        <span class="tl-date">Jan 2022 — Sep 2024</span>
+        <h3>Career break — parental leave</h3>
+      </div>
+
+      <div class="tl-item rv">
+        <span class="tl-date">Jun 2019 — Dec 2021</span>
+        <h3>Project Manager</h3>
+        <p class="tl-org">Ajax Systems</p>
+        <ul>
+          <li>Managed embedded device development — intrusion sensors and video devices — from concept to serial manufacturing, owning budget, timeline and scope. <strong>Delivered 15+ product releases.</strong></li>
+          <li>Translated business and market requirements into technical specifications for engineering teams, and engineering constraints back into business language.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item rv">
+        <span class="tl-date">Jun 2017 — Jun 2019</span>
+        <h3>QA Lead Engineer</h3>
+        <p class="tl-org">Ajax Systems</p>
+        <ul>
+          <li>Full-cycle hardware and software testing of embedded IoT devices.</li>
+          <li>Built a device QA team from scratch and created the internal training programme for embedded QA engineers.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item rv">
+        <span class="tl-date">Jun 2014 — May 2019</span>
+        <h3>Engineer</h3>
+        <p class="tl-org">JSC "HC Ukrspetstechnika"</p>
+        <ul>
+          <li>Developed receiver and probing-signal generator blocks for P-18 radar.</li>
+          <li>Built mathematical models of radio-wave propagation and statistical signal-detection algorithms — the applied-statistics work behind the publications, released under the maiden name N. Babanska.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">05</span><h2>Education &amp; Research</h2></div>
+    <div class="two-col">
+      <div class="card rv">
+        <span class="tl-date">Dec 2025 — Aug 2026</span>
+        <h3>Machine Learning Programme</h3>
+        <p class="tl-org">Data Loves Academy</p>
+        <p>Classical ML, NLP, deep learning with PyTorch, time series, MLOps, and LLM applications — LangChain, LangGraph, RAG and agents. Concluded with a three-month engineering internship.</p>
+      </div>
+      <div class="card rv">
+        <span class="tl-date">Sep 2009 — Jun 2015</span>
+        <h3>MSc, Radar Communications &amp; Systems Technology</h3>
+        <p class="tl-org">National Aviation University</p>
+        <p>Signal processing, applied statistics and mathematical modelling. Second specialisation: Data Processing.</p>
+      </div>
+      <div class="card rv">
+        <span class="tl-date">Peer-reviewed research</span>
+        <h3>9 publications · h-index 3</h3>
+        <p class="tl-org"><a href="https://scholar.google.com/citations?user=cmXzl2QAAAAJ" target="_blank" rel="noopener">Google Scholar →</a></p>
+        <p>Signal detection and applied statistics, including IEEE-indexed work. Published under the maiden name N. Babanska.</p>
+      </div>
+      <div class="card rv">
+        <span class="tl-date">Languages</span>
+        <h3>Five, at working range</h3>
+        <div class="lang-row">
+          <span class="tag">Ukrainian — native</span><span class="tag">English — B2</span>
+          <span class="tag">Spanish — A2</span><span class="tag">Norwegian — A2</span><span class="tag">Finnish — A2</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">06</span><h2>Contact</h2></div>
+    <div class="contact-inner rv">
+      <h2>Let's talk about your models.</h2>
+      <p>
+        I'm looking for a Junior ML / AI Engineer role — LLM and RAG applications, predictive modeling,
+        or evaluation-heavy work where getting the number right matters. Based in Kyiv, open to remote.
+        The fastest way to reach me is email.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:nadiiasmilianska@gmail.com?subject=ML%2FAI%20Engineer%20role">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          nadiiasmilianska@gmail.com
+        </a>
+        <a class="btn" href="tel:+380661829022">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+          +380 66 182 9022
+        </a>
+      </div>
+      <div class="links-row">
+        <a class="btn" href="https://www.linkedin.com/in/nadiia-smilianska-86034413b/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1a3.8 3.8 0 013.4-1.9c3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 112.1-2.1 2.1 2.1 0 01-2.1 2.1zM7 20.4H3.5V9H7v11.4zM22.2 0H1.8A1.8 1.8 0 000 1.8v20.4A1.8 1.8 0 001.8 24h20.4a1.8 1.8 0 001.8-1.8V1.8A1.8 1.8 0 0022.2 0z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" href="https://github.com/fox-n" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+          GitHub
+        </a>
+        <a class="btn" href="https://scholar.google.com/citations?user=cmXzl2QAAAAJ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+          Google Scholar
+        </a>
+        <a class="btn" href="https://quora-semantic-duplicate-detection.streamlit.app/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+          Live demo
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;width:100%">
+    <span>© <span id="yr">2026</span> Nadiia Smilianska</span>
+    <span class="mono">Kyiv, Ukraine · Built by hand, no frameworks</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+
+  // restore saved theme (defaults to dark)
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  } catch (e) {}
+
+  btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#0a0a0a' : '#fafafa');
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  // nav border on scroll
+  var nav = document.getElementById('nav');
+  var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // reveal on scroll
+  var items = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
